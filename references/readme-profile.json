@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 176｜Hand-drawn Ritual Diagram in Shallow Relief: places the photo's most recognisable subject at the heart of an intricate, strictly ordered hand-drawn ritual diagram — concentric rings, radial axes, orbits, polygons, arcs, broken rings, nodes, fine patterns and repeated emblems, dense at the centre and thinning outward — in fine gongbi-like lines with slight hand error and a light isometric shallow relief. Bright colours from the photo (sky blue, lake teal, fresh green, warm yellow, coral) on a near-white ground, very large whitespace, a few quiet words; no sci-fi glow or game skill circle. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-176 or asks for a mandala-like ritual diagram or intricate fine-line circle from a photo.",
-  "short_description": "工笔阵盘微立体志：让照片主体坐镇一座工笔细线画的精密阵盘中心，层层浮起又向外疏开",
+  "short_description": "细金线套环·工笔线描·彩绘怀表盘：让照片主体坐镇一座工笔细线画的精密阵盘中心，层层浮起又向外疏开",
   "zh-CN": {
-    "name": "工笔阵盘微立体志",
+    "name": "细金线套环·工笔线描·彩绘怀表盘",
+    "old_name": "工笔阵盘微立体志",
+    "open": "细金线套出一层层圆盘，把景物托在正中，外圈还悬着星月和细珠。",
+    "points": [
+      {
+        "title": "偏不让圆框全圈住",
+        "text": "石墙睡猫那张，黄绿的叶子顺着花枝探出了左侧圆环。整圈细线画得极规矩，偏偏放任枝叶出格。圆盘边线被这么撑开，外框才不会死死箍住画面。",
+        "sample": "sample-07.png"
+      },
+      {
+        "title": "手绘带出了浮雕棱角",
+        "text": "远望富士山那张，阵盘看着像件能拨动的铜摆件。女生和猫坐在多层圆台上，两段青绿配米黄的电车嵌进外圈凹槽。圆环一层压着一层，指尖划过去准能摸到错落的棱边。",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "提示词里的「高低错层」管的是落差。圆环一圈高、一圈低，有的还悬着，人和猫坐进去就像坐在小舞台上，不再是贴在盘子里。画生日蛋糕也行，一层一圈，蜡烛立在最高处。",
+    "trick_prompt": "工笔线描重构主体，多层圆环、断环与放射轴线围成阵盘，部分圆环与台基做高低错层和局部悬浮，取原图明快色，浅白留白。",
+    "when": "带前景和远景的旅行照：海边站台、花树石阶，或者墙头小猫。",
     "tagline": "让照片主角坐镇一座工笔细线画成的精密阵盘中心，层层浮起，越往外越疏。",
     "look": "照片里最好认的主体成为一座手绘阵盘的核心，阵盘由同心圆环、放射轴线、环形轨迹、几何切片、多边形、弧线、断环、节点、细密纹样、方向符号和重复图腾严格有序地组成，主体周围最密，向外一层层疏开。线条是纤细精致的工笔式手绘，有轻微提按和人工误差，部分圆环和台基带一点等距视角的高低错层、浅浮雕和悬浮感。颜色从照片里挑最鲜亮的，调成天空蓝、湖水青、嫩绿、暖黄、珊瑚橙、桃粉这类明快色，背景是很浅的暖白或象牙白。阵盘四周大片留白，少量字落在留白或阵盘边缘。",
     "traits": [
