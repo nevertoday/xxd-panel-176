@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 176｜Hand-drawn Ritual Diagram in Shallow Relief
+# XXD Panel 176｜Fine Gold Rings · Meticulous Lines · Painted Pocket-Watch Dial
 
 **Seats the star of your photo at the centre of an intricate fine-line ritual diagram that rises in layers and opens outward.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+Fine gold lines loop into layer upon layer of circles, holding the scene in the centre. Stars, moons and tiny beads hang from the outer ring.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-07.png" alt="Let the leaves break the circle"><br><strong>Let the leaves break the circle</strong><br>In the stone-wall cat picture, yellow-green leaves reach out past the circle on the left. The fine lines around the ring are drawn with perfect care, yet the branches get to stray beyond it. That push against the rim keeps the circle from clamping down on the whole scene.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-09.png" alt="Hand-drawn, with raised edges"><br><strong>Hand-drawn, with raised edges</strong><br>In the Mount Fuji picture, the ringed disc looks like a little brass ornament with movable parts. A person and a cat sit on stacked round platforms, while two sections of teal-and-cream train fit into grooves around the edge. Each ring rests on the one below, with ridges that look as if you could trace them with a fingertip.</td>
+  </tr>
+</table>
+
+**Steal this trick:** In the prompt, “layered at different heights” is what creates the steps. Some rings sit high, others low, and some seem to float. Put the person and cat inside, and they look as if they're sitting on a tiny stage instead of lying flat on a dial. It works for a birthday cake too: stack the layers in rings and set the candles on the highest one.
+
+Copy this line:
+
+> Rebuild the subject in detailed line drawing, with layered rings, broken circles and radiating axes forming a ringed disc; set some rings and platforms at different heights, with a few parts floating. Use the original image's bright colours, leaving pale areas of open space.
+
+**When to use it:** Travel photos with foreground and distance: a seaside platform, flower-lined stone steps, or a cat on a wall.
+
+**Formerly:** Hand-drawn Ritual Diagram in Shallow Relief<br>**Keywords:** Intricate diagram · Fine gongbi lines · Shallow relief layers · Fresh colour · Near-white ground
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 176 prompt.
 
-- **What it looks like:** The most recognisable subject becomes the core of a hand-drawn diagram built in strict order from concentric rings, radial axes, orbits, geometric slices, polygons, arcs, broken rings, nodes, fine patterns, direction marks and repeated emblems, densest around the subject and opening out layer by layer. The lines are fine, delicate gongbi-style drawing with slight pressure changes and hand error, and some rings and platforms step up or float in a light isometric shallow relief. The brightest colours in the photo become fresh tones such as sky blue, lake teal, fresh green, warm yellow, coral and peach, on a very pale warm-white or ivory ground. Wide white space surrounds the diagram, with a few words in it or at the diagram's edge.
-- **Keywords:** Intricate diagram · Fine gongbi lines · Shallow relief layers · Fresh colour · Near-white ground
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 

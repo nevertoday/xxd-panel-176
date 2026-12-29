@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 176｜Hand-drawn Ritual Diagram in Shallow Relief: places the photo's most recognisable subject at the heart of an intricate, strictly ordered hand-drawn ritual diagram — concentric rings, radial axes, orbits, polygons, arcs, broken rings, nodes, fine patterns and repeated emblems, dense at the centre and thinning outward — in fine gongbi-like lines with slight hand error and a light isometric shallow relief. Bright colours from the photo (sky blue, lake teal, fresh green, warm yellow, coral) on a near-white ground, very large whitespace, a few quiet words; no sci-fi glow or game skill circle. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-176 or asks for a mandala-like ritual diagram or intricate fine-line circle from a photo.",
+  "skill_description": "XXD Panel 176｜Fine Gold Rings · Meticulous Lines · Painted Pocket-Watch Dial: places the photo's most recognisable subject at the heart of an intricate, strictly ordered hand-drawn ritual diagram — concentric rings, radial axes, orbits, polygons, arcs, broken rings, nodes, fine patterns and repeated emblems, dense at the centre and thinning outward — in fine gongbi-like lines with slight hand error and a light isometric shallow relief. Bright colours from the photo (sky blue, lake teal, fresh green, warm yellow, coral) on a near-white ground, very large whitespace, a few quiet words; no sci-fi glow or game skill circle. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-176 or asks for a mandala-like ritual diagram or intricate fine-line circle from a photo. Formerly Hand-drawn Ritual Diagram in Shallow Relief.",
   "short_description": "细金线套环·工笔线描·彩绘怀表盘：让照片主体坐镇一座工笔细线画的精密阵盘中心，层层浮起又向外疏开",
   "zh-CN": {
     "name": "细金线套环·工笔线描·彩绘怀表盘",
@@ -41,7 +41,24 @@
     ]
   },
   "en": {
-    "name": "Hand-drawn Ritual Diagram in Shallow Relief",
+    "name": "Fine Gold Rings · Meticulous Lines · Painted Pocket-Watch Dial",
+    "old_name": "Hand-drawn Ritual Diagram in Shallow Relief",
+    "open": "Fine gold lines loop into layer upon layer of circles, holding the scene in the centre. Stars, moons and tiny beads hang from the outer ring.",
+    "points": [
+      {
+        "title": "Let the leaves break the circle",
+        "text": "In the stone-wall cat picture, yellow-green leaves reach out past the circle on the left. The fine lines around the ring are drawn with perfect care, yet the branches get to stray beyond it. That push against the rim keeps the circle from clamping down on the whole scene.",
+        "sample": "sample-07.png"
+      },
+      {
+        "title": "Hand-drawn, with raised edges",
+        "text": "In the Mount Fuji picture, the ringed disc looks like a little brass ornament with movable parts. A person and a cat sit on stacked round platforms, while two sections of teal-and-cream train fit into grooves around the edge. Each ring rests on the one below, with ridges that look as if you could trace them with a fingertip.",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "In the prompt, “layered at different heights” is what creates the steps. Some rings sit high, others low, and some seem to float. Put the person and cat inside, and they look as if they're sitting on a tiny stage instead of lying flat on a dial. It works for a birthday cake too: stack the layers in rings and set the candles on the highest one.",
+    "trick_prompt": "Rebuild the subject in detailed line drawing, with layered rings, broken circles and radiating axes forming a ringed disc; set some rings and platforms at different heights, with a few parts floating. Use the original image's bright colours, leaving pale areas of open space.",
+    "when": "Travel photos with foreground and distance: a seaside platform, flower-lined stone steps, or a cat on a wall.",
     "tagline": "Seats the star of your photo at the centre of an intricate fine-line ritual diagram that rises in layers and opens outward.",
     "look": "The most recognisable subject becomes the core of a hand-drawn diagram built in strict order from concentric rings, radial axes, orbits, geometric slices, polygons, arcs, broken rings, nodes, fine patterns, direction marks and repeated emblems, densest around the subject and opening out layer by layer. The lines are fine, delicate gongbi-style drawing with slight pressure changes and hand error, and some rings and platforms step up or float in a light isometric shallow relief. The brightest colours in the photo become fresh tones such as sky blue, lake teal, fresh green, warm yellow, coral and peach, on a very pale warm-white or ivory ground. Wide white space surrounds the diagram, with a few words in it or at the diagram's edge.",
     "traits": [
@@ -63,15 +80,32 @@
     ]
   },
   "ja": {
-    "name": "細密手描きの浅浮彫儀式図",
-    "tagline": "写真の主役を、工筆の細線で描いた精緻な陣図の中心に据え、層を重ねて浮かせ、外へ向かってまばらにします。",
+    "name": "細い金線の環・細密な線描・彩色の懐中時計の文字盤",
+    "old_name": "細密手描きの浅浮彫儀式図",
+    "open": "細い金線が何層もの円環を描き、景色を真ん中に支えています。外側の輪には星や月、細かなビーズが吊るされています。",
+    "points": [
+      {
+        "title": "円を最後まで閉じない",
+        "text": "石垣で眠る猫の絵では、黄緑の葉が花枝に沿って左側の円環から伸び出しています。きちんと描かれた細い線の輪なのに、枝葉だけは枠の外へ。円盤の縁が枝葉に押し広げられたように見え、外枠が画面をきつく囲い込まなくなります。",
+        "sample": "sample-07.png"
+      },
+      {
+        "title": "手描きで浮き彫りのような稜線",
+        "text": "遠くに富士山を望む絵では、円盤が手で動かせそうな銅製の飾り物のように見えます。人と猫は何段もの円形の台に座り、青緑とクリーム色の電車の一部が2か所、外側の溝にはめ込まれています。円環が何層も重なり、指先でなぞれば段差の角に触れられそうです。",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "プロンプトの「高低差」は、段のつき方を決めます。円環ごとに高さを変え、一部を浮かせると、人や猫が小さな舞台に座っているように見え、円盤に貼りついた感じがなくなります。誕生日ケーキにも使えます。段ごとに円を重ね、いちばん高いところにろうそくを立てます。",
+    "trick_prompt": "細密な線描で主役を再構成。多層の円環、途切れた円環、放射状の軸線で円盤を囲む。一部の円環と台座に高低差をつけ、部分的に浮かせる。元画像の明るい色を使い、白っぽい余白を残す。",
+    "when": "前景と遠景のある旅の写真に。海辺のホーム、花の咲く木と石段、あるいは塀の上の猫に。",
+    "tagline": "写真の主役を、細密な線で描いた精巧な円盤の中心に据えます。層を重ねて浮かせ、外へ向かうほど間隔を広げます。",
     "look": "写真でいちばん目立つ主役が、手描きの陣図の核になります。陣図は同心円、放射軸、環状の軌跡、幾何学の切片、多角形、弧、途切れた輪、節点、細かな文様、方向を示す記号、繰り返す紋章を厳密な秩序で組んだもので、主役のまわりがいちばん密で、外へ一層ずつ開いていきます。線は工筆画のように細く繊細で、わずかな筆圧の変化と手の誤差があり、一部の輪や台座は軽い等角投影の段差、浅浮彫、浮遊感を持ちます。色は写真でいちばん明るい色を選び、空色、湖の青緑、若葉色、暖かな黄、珊瑚色、桃色のような軽やかな色にし、地はごく淡い温かな白か象牙色です。陣図のまわりは広い余白で、言葉は余白か陣図の縁に少しだけ入ります。",
     "traits": [
-      "精緻な陣図",
-      "工筆の細線",
-      "浅浮彫の層",
-      "生き生きした色",
-      "白に近い地と余白"
+      "複雑な円盤",
+      "細密な線",
+      "浅い浮き彫りの層",
+      "生き生きとした配色",
+      "白に近い背景と広い余白"
     ],
     "good": [
       "中心感があり、まわりを囲むのが似合う主役：花、猫、ランプ、座る人",
@@ -85,15 +119,32 @@
     ]
   },
   "ko": {
-    "name": "정교한 손그림 의식 도형 부조",
-    "tagline": "사진 속 주인공을 공필 세선으로 그린 정교한 진법 도형의 중심에 앉히고, 층층이 띄우며 바깥으로 성기게 펼칩니다.",
+    "name": "가는 금선 고리 · 공필 선화 · 색칠한 회중시계판",
+    "old_name": "정교한 손그림 의식 도형 부조",
+    "open": "가는 금선이 여러 겹의 원반을 만들고, 풍경을 한가운데 받쳐 줘요. 바깥 고리에는 별과 달, 작은 구슬이 매달려 있어요.",
+    "points": [
+      {
+        "title": "원을 다 닫지는 않았어요",
+        "text": "돌담 위에서 잠든 고양이가 있는 그림을 보면, 황록색 잎이 꽃가지에 이어져 왼쪽 고리 밖으로 뻗어 나와요. 고리 전체는 가느다란 선으로 반듯하게 그렸는데, 가지와 잎은 일부러 틀 밖으로 내보냈어요. 이렇게 원반의 테두리가 바깥으로 벌어져야 바깥 틀이 그림을 꽉 조이지 않아요.",
+        "sample": "sample-07.png"
+      },
+      {
+        "title": "손그림이 만든 부조의 모서리",
+        "text": "후지산을 멀리 바라보는 그림 속 원형 장식 구조는 손으로 돌려 볼 수 있는 구리 장식품처럼 보여요. 사람과 고양이는 여러 겹의 둥근 단 위에 앉아 있고, 청록색과 미색으로 된 전차 두 칸이 바깥 고리의 홈에 끼워져 있어요. 고리가 층층이 겹쳐 있어서 손끝으로 훑으면 들쭉날쭉한 모서리가 만져질 것 같아요.",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "프롬프트의 '높낮이 차'는 층을 어떻게 쌓을지 정해요. 고리를 한 층은 높게, 다음 층은 낮게 놓고 일부는 공중에 띄우면, 사람과 고양이가 원반에 붙은 게 아니라 작은 무대에 앉은 것처럼 보여요. 생일 케이크에도 써 볼 수 있어요. 층마다 고리를 두르고, 가장 높은 곳에 촛불을 세워요.",
+    "trick_prompt": "공필 선화로 주요 소재를 재구성하고, 여러 겹의 고리와 끊긴 고리, 방사형 축선으로 원형 장식판을 구성. 일부 고리와 받침대는 높낮이를 달리하고 부분적으로 공중에 띄우기. 원본의 밝은 색을 사용하고, 옅은 흰색 여백을 남기기.",
+    "when": "전경과 원경이 함께 있는 여행 사진에 잘 어울려요. 바닷가 역, 꽃나무가 있는 돌계단, 담장 위의 고양이 같은 장면이요.",
+    "tagline": "사진 속 주인공을 공필 세선으로 그린 정교한 원형 장식판의 중심에 앉히고, 층층이 띄워 바깥으로 갈수록 성기게 배치해요.",
     "look": "사진에서 가장 알아보기 쉬운 주인공이 손그림 진법 도형의 중심이 됩니다. 도형은 동심원, 방사 축, 원형 궤도, 기하 조각, 다각형, 호, 끊긴 고리, 마디, 촘촘한 무늬, 방향 기호, 반복되는 문장을 엄격한 질서로 짠 것으로, 주인공 주변이 가장 빽빽하고 바깥으로 한 겹씩 성기게 열립니다. 선은 공필화처럼 가늘고 섬세하며 약간의 필압 변화와 손의 오차가 있고, 일부 고리와 받침은 가벼운 등각 투영의 높낮이, 얕은 부조, 떠 있는 느낌을 가집니다. 색은 사진에서 가장 밝은 색을 골라 하늘색, 호수빛 청록, 연두, 따뜻한 노랑, 산호 주황, 복숭아빛 분홍 같은 산뜻한 색으로 바꾸고, 바탕은 아주 연한 따뜻한 흰색이나 상아색입니다. 도형 주변은 넓은 여백이고, 글은 여백이나 도형 가장자리에 조금만 들어갑니다.",
     "traits": [
-      "정교한 진법 도형",
+      "복잡한 원형 장식판",
       "공필 세선",
-      "얕은 부조 층위",
-      "생기 있는 색",
-      "흰빛 바탕과 여백"
+      "미세한 입체감이 있는 층위",
+      "생기 있는 색감",
+      "거의 흰 배경과 넓은 여백"
     ],
     "good": [
       "중심감이 있어 둘러싸기 좋은 주인공: 꽃, 고양이, 등불, 앉아 있는 사람",
@@ -107,15 +158,32 @@
     ]
   },
   "ar": {
-    "name": "مخطط طقسي مرسوم يدوياً بنحت ضحل",
-    "tagline": "يُجلس بطل صورتك في قلب مخطط طقسي دقيق مرسوم بخطوط رفيعة، يرتفع طبقات وينفتح نحو الخارج.",
+    "name": "حلقات ذهبية رفيعة · رسم صيني دقيق الخطوط · قرص ساعة جيب مرسوم",
+    "old_name": "مخطط طقسي مرسوم يدوياً بنحت ضحل",
+    "open": "تكوّن الخطوط الذهبية الدقيقة أقراصاً متراكبة تحمل المشهد في مركزها، وتعلّق حولها نجوماً وأقماراً وخرزات صغيرة.",
+    "points": [
+      {
+        "title": "أغصان تتجاوز الدائرة",
+        "text": "في مشهد القط النائم على الجدار الحجري، تمتد أوراق خضراء مصفرّة مع الأغصان إلى خارج الحلقة اليسرى. رُسمت الدائرة كلها بخطوط دقيقة ومنتظمة، لكن الأغصان تُركت تتجاوز حدودها. هكذا تتسع حافة القرص، فلا يطوّق الإطار المشهد بإحكام.",
+        "sample": "sample-07.png"
+      },
+      {
+        "title": "الخطوط المرسومة تُظهر حوافَّ بارزة",
+        "text": "في مشهد جبل فوجي من بعيد، يبدو القرص الزخرفي كأنه قطعة نحاسية قابلة للتحريك. يجلس الشخص والقط على منصات دائرية متعددة الطبقات، ويدخل مقطعان من القطار الأخضر المزرق والأصفر الكريمي في أخاديد الحلقة الخارجية. تتراكب الحلقات طبقة فوق أخرى، بحواف متفاوتة تكاد تشعر بها أطراف الأصابع.",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "عبارة «اختلاف الارتفاعات بين الطبقات» في الموجّه تحدد الفروق في الارتفاع. تكون حلقة أعلى من أخرى، وتكون بعض الحلقات معلّقة أيضاً؛ عندها يبدو جلوس الشخص والقط عليها كأنهما على منصة صغيرة، لا كأنهما ملتصقان بقرص. ويناسب ذلك كعكة عيد الميلاد أيضاً: حلقة لكل طبقة، والشموع عند أعلى نقطة.",
+    "trick_prompt": "أعد بناء العنصر الرئيسي برسم خطي صيني دقيق؛ وأحطّه بقرص زخرفي من حلقات متعددة ودوائر غير مكتملة ومحاور شعاعية. اجعل بعض الحلقات والقواعد على ارتفاعات مختلفة، واجعل بعضها معلّقاً جزئياً. استخدم ألوان الصورة الأصلية المشرقة واترك فراغاً أبيض فاتحاً.",
+    "when": "صور السفر التي تضم مقدمة ومشهداً بعيداً: محطة على البحر، أو درجات حجرية تحت الأشجار المزهرة، أو قطاً على جدار.",
+    "tagline": "يحوّل العنصر الرئيسي في الصورة إلى محور قرص زخرفي دقيق مرسوم بخطوط صينية رفيعة؛ ترتفع حلقاته طبقةً فوق طبقة، وتزداد المسافات بينها كلما اتجهنا نحو الخارج.",
     "look": "يصبح أوضح عنصر في الصورة قلب مخطط مرسوم يدوياً يُبنى بنظام صارم من حلقات متحدة المركز ومحاور شعاعية ومدارات وشرائح هندسية ومضلعات وأقواس وحلقات متقطعة وعُقد وزخارف دقيقة وعلامات اتجاه وشعارات متكررة، أكثف ما يكون حول العنصر ثم ينفتح طبقة بعد طبقة. الخطوط رفيعة ورقيقة على طريقة رسم الغونغبي الصيني الدقيق، فيها تغيّر خفيف في الضغط وأثر اليد، وبعض الحلقات والقواعد ترتفع أو تطفو في نحت ضحل بمنظور متساوي القياس خفيف. تصبح أزهى ألوان الصورة درجات منعشة مثل أزرق السماء وفيروزي البحيرة والأخضر الغض والأصفر الدافئ والمرجاني والخوخي، على أرضية بيضاء دافئة أو عاجية فاتحة جداً. يحيط بالمخطط فراغ أبيض واسع، فيه كلمات قليلة أو عند حافة المخطط.",
     "traits": [
-      "مخطط دقيق معقد",
-      "خطوط غونغبي رفيعة",
-      "طبقات نحت ضحل",
-      "ألوان منعشة",
-      "أرضية قريبة من الأبيض"
+      "قرص زخرفي معقّد",
+      "خطوط صينية دقيقة",
+      "طبقات بارزة بارتفاعات طفيفة",
+      "ألوان حيوية",
+      "خلفية شبه بيضاء ومساحة فارغة واسعة"
     ],
     "good": [
       "عناصر ذات مركز قوي يناسبها أن تُحاط: زهرة، قطة، مصباح، شخص جالس",
